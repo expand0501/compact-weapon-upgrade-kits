@@ -1,0 +1,6 @@
+{
+  "name": "Compact Weapon Upgrade Kits",
+  "version": "0.1.0",
+  "zip": "Compact_Weapon_Upgrade_Kits_by_Expand_{version}",
+  "versionFiles": ["src/readme.txt", "src/gamedata/configs/mod_system_zzzzzzzzzzzzzzzzzzzz_expand_compact_weapon_kits.ltx"]
+}
