@@ -4,6 +4,8 @@
 
 Eleven tactical weapon upgrade kits in S.T.A.L.K.E.R. Anomaly G.A.M.M.A. fit in 2×2 inventory cells. Their original artwork is scaled proportionally and centered with transparent padding. Works with or without Kos' GRIP.
 
+Starting with 1.0.1, HD Inventory Icons Framework automatically selects the sharper 200×200-pixel icons. Standard GAMMA uses the 100×100-pixel icons.
+
 Affected kits include the SR-1MP and SR-1MP [RDS], PL-15, SR-2M, S.U.P., Vityaz, Kiparis, PB, PM, M9A3 and TT-33.
 
 [Download the latest release](https://github.com/expand0501/compact-weapon-upgrade-kits/releases/latest)
@@ -17,6 +19,8 @@ If an icon looks wrong, include the kit name, a screenshot, and any other icon p
 ## Русский
 
 Одиннадцать тактических комплектов модернизации оружия в S.T.A.L.K.E.R. Anomaly G.A.M.M.A. занимают 2×2 ячейки инвентаря. Исходные изображения уменьшены с сохранением пропорций и выровнены по центру. Патч работает с Kos' GRIP и без него.
+
+Начиная с 1.0.1, HD Inventory Icons Framework автоматически подхватывает более чёткие иконки 200×200 пикселей. В обычной GAMMA используются иконки 100×100 пикселей.
 
 Затронуты комплекты для СР-1МП и СР-1МП [RDS], ПЛ-15, СР-2М, S.U.P., «Витязя», «Кипариса», ПБ, ПМ, M9A3 и ТТ-33.
 

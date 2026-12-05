@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Added a sharper 200×200-pixel icon tile for each of the 11 kits when HD Inventory Icons Framework is enabled. The inventory footprint remains 2×2.
+- Standard GAMMA uses the original 100×100-pixel atlas automatically.
+
 ## 1.0.0
 
 - First public release. Eleven tactical weapon upgrade kits occupy 2×2 inventory cells.
