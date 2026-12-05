@@ -1,4 +1,4 @@
-Compact Weapon Upgrade Kits 0.1.0 by Expand
+Compact Weapon Upgrade Kits 1.0.0 by Expand
 
 EN
 Changes 11 tactical weapon upgrade kits from 3x2 to 2x2 inventory cells. The existing artwork is scaled proportionally and padded with transparency.
